@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 240 15% 8%;
+  --text: 0 0% 95%;
+  --accent: 150 100% 45%;
+  --border: 240 10% 20%;
+  --danger: 0 85% 55%;
+  --primary: 280 100% 55%;
+  --surface: 240 12% 12%;
+  --text-muted: 0 0% 60%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: hsl(var(--bg));
+  color: hsl(var(--text));
+  overflow-x: hidden;
+}
+
+.stat-bar-fill {
+  animation: stat-fill 1s ease-out forwards;
+}
+
+@layer utilities {
+  .text-display {
+    @apply text-3xl md:text-5xl font-black tracking-tight;
+  }
+  
+  .text-h1 {
+    @apply text-2xl md:text-3xl font-bold;
+  }
+  
+  .text-h2 {
+    @apply text-xl md:text-2xl font-semibold;
+  }
+  
+  .text-micro {
+    @apply text-xs uppercase tracking-wide font-medium;
+  }
+}
